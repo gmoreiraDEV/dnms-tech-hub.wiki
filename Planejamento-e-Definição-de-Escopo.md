@@ -127,8 +127,22 @@ Tela inicial com cards de conteúdo: devocionais, artigos, notícias
 ---
 
 ### US04 – Submissão de Ideias
+**Requisito Funcional**
 
-*(Você já escreveu – mantido)*
+* Formulário com campos: título (≤ 100 caracteres), descrição (≤ 1000 caracteres), estágio (dropdown: Seed, Incubation).
+* Upload de arquivos (PDF, PPT) até 10 MB.
+* Notificação no dashboard de avaliação após envio.
+
+**Critérios de Aceitação**
+
+* Validação client-side de tamanho e tipo de arquivo.
+* Envio retorna sucesso (200) e aparece na lista de ideias no painel Admin.
+* Erro de upload apresenta mensagem clara ao usuário.
+
+**Métricas de Sucesso**
+
+* ≥ 20 ideias submetidas na primeira semana.
+* Taxa de erro de upload < 2%.
 
 ---
 
