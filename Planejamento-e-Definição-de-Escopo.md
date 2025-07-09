@@ -197,6 +197,3 @@ Página com listagem de oportunidades por projeto ou área
 * ≥ 10 vagas cadastradas em 2 semanas
 * ≥ 25% de cliques em “Quero Participar”
 
----
-
-Se quiser, posso gerar isso como um documento Markdown ou colocar no seu board do GitHub Projects. Deseja que eu faça isso agora?
