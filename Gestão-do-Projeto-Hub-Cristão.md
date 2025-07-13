@@ -96,6 +96,9 @@ type: wontfix | Esta issue não será corrigida ou implementada, geralmente por 
 <p><strong>Por Epic:</strong></p>
 <ul>
 <li>
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
 
 Epic | Descrição
 -- | --
@@ -112,8 +115,7 @@ Epic08: Design | Identidade visual do sistema: paleta de cores, tipografia, wire
 </body></html><!--EndFragment-->
 </body>
 </html>
-<ul>
-<li>
+<hr>
 <h3>5. Estrutura das Issues</h3>
 <p>Cada issue deve conter:</p>
 <ul>
