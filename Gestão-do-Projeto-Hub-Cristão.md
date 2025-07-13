@@ -110,7 +110,7 @@ type: wontfix | Esta issue não será corrigida ou implementada, geralmente por 
 <p><strong>Critérios de aceitação objetivos</strong></p>
 </li>
 <li>
-<p><strong>Labels de prioridade, tipo, estágio e módulo</strong></p>
+<p><strong>Labels de prioridade, tipo, estágio e epic</strong></p>
 </li>
 <li>
 <p><strong>Status no board do projeto</strong></p>
@@ -122,7 +122,7 @@ type: wontfix | Esta issue não será corrigida ou implementada, geralmente por 
 <p><strong>Responsável atribuído</strong> (se possível)</p>
 </li>
 <li>
-<p><strong>Relacionamento com outras issues</strong> (módulos, dependências, user stories)</p>
+<p><strong>Relacionamento com outras issues</strong> (epics, dependências, user stories)</p>
 </li>
 <li>
 <p><strong>Sub-issues técnicas</strong>, se necessário, para desdobrar a tarefa em etapas menores</p>
