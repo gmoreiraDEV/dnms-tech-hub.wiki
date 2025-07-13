@@ -96,7 +96,22 @@ type: wontfix | Esta issue não será corrigida ou implementada, geralmente por 
 <p><strong>Por Epic:</strong></p>
 <ul>
 <li>
-<p><code inline="">Epic01: usuários</code>, <code inline="">Epic02: conteúdo</code>, etc.</p>
+
+Epic | Descrição
+-- | --
+Epic00: Definition | Alinhamento inicial do projeto: definição de escopo, personas, jornadas e funcionalidades.
+Epic01: Users | Gestão de contas de usuário: registro, login, perfis e permissões.
+Epic02: Submission | Fluxo de submissão de ideias: formulários, upload de arquivos (pitch decks) e definição de estágio.
+Epic03: Evaluation | Dashboard de avaliação profética, sistema de curadoria e feedbacks espirituais.
+Epic04: Content | Feed com devocionais, artigos e notícias, incluindo ordenação, exibição e filtros.
+Epic05: Opportunities | Página de vagas e oportunidades, com filtros por área e funcionalidades para formação de times (squads).
+Epic06: Communication | Comunicação interna por meio de chats temáticos e fóruns por área de atuação.
+Epic07: Infrastructure | Infraestrutura técnica: CI/CD, Docker, deploy, métricas de performance e staging.
+Epic08: Design | Identidade visual do sistema: paleta de cores, tipografia, wireframes e testes de usabilidade.
+
+</body></html><!--EndFragment-->
+</body>
+</html>
 </li>
 </ul>
 <hr>
