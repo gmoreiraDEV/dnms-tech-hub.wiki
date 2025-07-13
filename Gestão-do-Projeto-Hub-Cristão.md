@@ -93,10 +93,10 @@ type: wontfix | Esta issue não será corrigida ou implementada, geralmente por 
 </body></html><!--EndFragment-->
 </body>
 </html>
-<p><strong>Por Módulo:</strong></p>
+<p><strong>Por Epic:</strong></p>
 <ul>
 <li>
-<p><code inline="">módulo: usuários</code>, <code inline="">módulo: conteúdo</code>, etc.</p>
+<p><code inline="">Epic01: usuários</code>, <code inline="">Epic02: conteúdo</code>, etc.</p>
 </li>
 </ul>
 <hr>
