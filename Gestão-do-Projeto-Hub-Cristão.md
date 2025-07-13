@@ -112,9 +112,8 @@ Epic08: Design | Identidade visual do sistema: paleta de cores, tipografia, wire
 </body></html><!--EndFragment-->
 </body>
 </html>
-</li>
-</ul>
-<hr>
+<ul>
+<li>
 <h3>5. Estrutura das Issues</h3>
 <p>Cada issue deve conter:</p>
 <ul>
