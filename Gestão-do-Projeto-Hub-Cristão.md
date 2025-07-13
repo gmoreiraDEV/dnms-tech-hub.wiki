@@ -10,10 +10,10 @@ Pós-MVP | Melhorias, novas funcionalidades, ajustes de usabilidade e expansão 
 
 <html>
 <body>
-<!--StartFragment--><h3 data-start="1144" data-end="1201">2. Organização por Módulos (substituindo "Épicos")</h3>
+<!--StartFragment--><h3 data-start="1144" data-end="1201">2. Organização por Epics </h3>
 <p data-start="1203" data-end="1295">Utilizamos o conceito de <strong data-start="1228" data-end="1239">módulos</strong> para agrupar as funcionalidades por domínio de atuação:</p>
 
-Módulo | Exemplos de Issues Relacionadas
+Epics | Exemplos de Issues Relacionadas
 -- | --
 RF00 - Definição do Projeto | Personas, Requisitos, Jornada de Usuário, Escopo
 RF01 – Gestão de Usuários | Registro, Login, Ativação de Conta, Perfis, Restrições de Acesso
